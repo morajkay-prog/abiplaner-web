@@ -1,0 +1,32 @@
+/* Rechtstexte für GitHub Pages. Farben wie web/css/app.css, Systemschrift (keine Netzwerkanfragen, keine eingebetteten Schriften). */
+:root{
+  --bg:#F2F5FA; --surface:#FFFFFF; --ink:#233042; --muted:#627089; --line:#D9E1EC;
+  --sky:#4F86D6; --sky-ink:#2A5CA6; --sky-soft:#DCE8FA;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121821; --surface:#1A222E; --ink:#E5EBF4; --muted:#93A0B4; --line:#2B3647;
+  --sky:#86AEEE; --sky-ink:#B4CEF7; --sky-soft:#22324B;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121821; --surface:#1A222E; --ink:#E5EBF4; --muted:#93A0B4; --line:#2B3647;
+  --sky:#86AEEE; --sky-ink:#B4CEF7; --sky-soft:#22324B;
+  color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+header{margin-bottom:24px}
+.brand{font-weight:700;color:var(--sky-ink);text-decoration:none;font-size:.95rem}
+h1{font-size:1.9rem;line-height:1.2;margin:8px 0 4px;letter-spacing:-.01em}
+h2{font-size:1.2rem;line-height:1.3;margin:32px 0 8px}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.25em}
+li{margin-bottom:6px}
+a{color:var(--sky-ink)}
+.muted{color:var(--muted);font-size:.92rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin:16px 0}
+.summary{background:var(--sky-soft);border:0}
+address{font-style:normal}
+nav.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
+nav.links a{display:inline-block;padding:10px 0;min-height:44px}
